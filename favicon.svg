@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Adri">
+  <rect width="64" height="64" rx="10" fill="#B22222"/>
+  <rect x="2" y="2" width="60" height="60" rx="8.5" fill="none" stroke="#F0C94A" stroke-width="2.4"/>
+  <polygon points="32,9.2 35.4,12.6 32,16 28.6,12.6" fill="#F0C94A"/>
+  <polygon points="32,48 35.4,51.4 32,54.8 28.6,51.4" fill="#F0C94A"/>
+  <text x="32" y="33.2" text-anchor="middle" dominant-baseline="central" font-family="Verdana, Geneva, sans-serif" font-size="22.5" font-weight="700" letter-spacing="0.2" fill="#F3EBD9">Adri</text>
+</svg>
