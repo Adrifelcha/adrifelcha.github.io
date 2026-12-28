@@ -2543,6 +2543,22 @@ ul.dropdown > li.subs:first-child,
     font-weight: normal;
 }
 
+.advisor-link {
+    color: #B22222;
+    font-size: 0.85em;
+    margin-left: 0.15em;
+    text-decoration: none;
+}
+
+.advisor-link:hover {
+    color: #C4786A;
+    text-decoration: none;
+}
+
+.advisor-link .fa-external-link {
+    font-size: 0.9em;
+}
+
 .event-body a {
     color: #B22222;  /* Matches your brick red color scheme */
     text-decoration: none;
