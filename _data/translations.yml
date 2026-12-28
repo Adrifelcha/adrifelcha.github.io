@@ -9,6 +9,7 @@ en:
     teaching: "Teaching Materials"
     blog: "<span class=\"nav-blog-title\">Adri's Blog</span><span class=\"nav-blog-subtitle\">Events &amp; Opinions</span>"
     events: "Events & Updates!"
+    favorites: "Favorites & Recommendations"
     thoughts: "Opinions and Thoughts"
   home:
     greeting: "Hi! Nice to meet you"
@@ -47,6 +48,7 @@ es:
     teaching: "Materiales de Enseñanza"
     blog: "<span class=\"nav-blog-title\">Blog de Adri</span><span class=\"nav-blog-subtitle\">Eventos y Opiniones</span>"
     events: "Eventos y Actualizaciones!"
+    favorites: "Favoritos y Recomendaciones"
     thoughts: "Opiniones y Pensamientos"
   home:
     greeting: "¡Holi! Mucho gusto"

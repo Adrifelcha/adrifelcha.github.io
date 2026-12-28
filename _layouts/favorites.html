@@ -1,0 +1,24 @@
+---
+layout: default
+---
+<div class="publications-container favorites-entry-page">
+    <div class="section-container">
+        <div class="favorites-entry-header">
+            <h2 class="section-title favorites-entry-title">{{ page.title }}</h2>
+            <a href="/favorites/" class="favorites-return-btn">
+                <i class="fa fa-hand-pointer-o" aria-hidden="true"></i>
+                <span class="favorites-return-btn-text">
+                    <span>Return to</span>
+                    <span>Favorites &amp; Recommendations</span>
+                </span>
+            </a>
+        </div>
+        <div class="blog-content">
+            {% assign display_updated = page.last_updated | default: page.date %}
+            <div class="blog-date">Last updated: {{ display_updated | date: "%-d %b %Y" }}</div>
+            <div class="blog-body">
+                {{ content }}
+            </div>
+        </div>
+    </div>
+</div>

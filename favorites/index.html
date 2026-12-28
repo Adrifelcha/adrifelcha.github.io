@@ -1,0 +1,43 @@
+---
+layout: default
+title: Favorites and recommendations
+---
+
+<div class="publications-container favorites-list-page">
+    <div class="section-container">
+        <div class="favorites-title-box">
+            <h2 class="section-title favorites-title">
+                <span class="favorites-title-line favorites-title-line--first">Favorites</span>
+                <span class="favorites-title-line favorites-title-line--second">&amp; Recommendations</span>
+            </h2>
+        </div>
+        <div class="favorites-title-rule" aria-hidden="true"></div>
+        <ul class="favorites-entry-list">
+            {% assign favorite_posts = site.posts | where: "category", "favorites" %}
+            {% if favorite_posts.size == 0 %}
+                {% assign favorite_posts = site.posts | where: "categories", "favorites" %}
+            {% endif %}
+            <!-- Sort by last_updated (newest first); fall back to date when missing -->
+            {% assign favorite_posts = favorite_posts | sort: "last_updated" | reverse %}
+
+            {% for post in favorite_posts %}
+            {% assign display_date = post.last_updated | default: post.date %}
+            <li class="favorites-entry">
+                <a href="{{ post.url }}" class="favorites-entry-link">
+                    <span class="favorites-bullet" aria-hidden="true"></span>
+                    <span class="favorites-entry-text">
+                        <span class="favorites-entry-title">{{ post.title }}</span>
+                        <span class="favorites-entry-date">Last updated: {{ display_date | date: "%-d %b %Y" }}</span>
+                    </span>
+                </a>
+            </li>
+            {% endfor %}
+
+            {% if favorite_posts.size == 0 %}
+            <li class="favorites-entry favorites-entry--empty">
+                No favorites yet. Check back soon!
+            </li>
+            {% endif %}
+        </ul>
+    </div>
+</div>
